@@ -4,30 +4,23 @@ export function Location() {
   return (
     <section id="info" className="section-pad bg-bg">
       <div className="site-grid items-stretch">
-        <div className="col-span-4 flex min-h-[520px] flex-col border-t-2 border-primary pt-6 md:col-span-4 lg:col-span-5">
+        <div className="col-span-4 flex min-h-[520px] flex-col border-t-2 border-primary pt-8 md:col-span-4 lg:col-span-5">
           <div>
-            <p className="label">Bratislava</p>
-            <h2 className="mt-5 text-[48px] font-bold uppercase leading-[0.95] tracking-[0.04em] text-text sm:text-[64px]">
-              NA ROHU
+            <h2 className="text-[48px] font-bold uppercase leading-[0.95] tracking-[0.04em] text-text sm:text-[64px]">
+              Kaviareň pri Istropolise
             </h2>
           </div>
 
-          <div className="mt-14 flex flex-1 items-center pb-2 sm:mt-16 lg:mt-8">
-            <div className="w-full space-y-10 border-l-2 border-primary pl-6 sm:pl-8">
+          <div className="mt-12 flex flex-1 items-center pb-2 lg:mt-8">
+            <div className="w-full space-y-8 border-l-2 border-primary pl-6 sm:pl-8">
               <div>
-                <p className="text-[17px] font-bold uppercase leading-none tracking-[0.06em] text-primary sm:text-[20px]">
-                  Adresa
-                </p>
-                <p className="mt-4 max-w-[420px] text-[30px] font-bold leading-[1.08] tracking-[0.02em] text-text sm:text-[36px]">
+                <p className="max-w-[420px] text-[30px] font-bold leading-[1.08] tracking-[0.02em] text-text sm:text-[36px]">
                   {cafeInfo.addressFull}
                 </p>
               </div>
 
               <div>
-                <p className="text-[17px] font-bold uppercase leading-none tracking-[0.06em] text-primary sm:text-[20px]">
-                  Otváracie hodiny
-                </p>
-                <p className="mt-4 text-[30px] font-bold leading-[1.08] tracking-[0.02em] text-text sm:text-[36px]">
+                <p className="text-[30px] font-bold leading-[1.08] tracking-[0.02em] text-text sm:text-[36px]">
                   {cafeInfo.hoursShort}
                 </p>
               </div>

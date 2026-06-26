@@ -9,20 +9,18 @@ export function Footer() {
         </div>
 
         <div className="col-span-4 border-t border-[color:rgb(28_28_28_/_0.2)] pt-5 md:col-span-2 lg:col-span-3">
-          <p className="label">Contact</p>
           <a
             href="https://www.instagram.com/roh.bratislava/"
             target="_blank"
             rel="noreferrer"
-            className="mt-4 block text-[16px] font-bold hover:text-primary"
+            className="block text-[16px] font-bold hover:text-primary"
           >
             @roh.bratislava
           </a>
         </div>
 
         <div className="col-span-4 border-t border-[color:rgb(28_28_28_/_0.2)] pt-5 md:col-span-2 lg:col-span-3">
-          <p className="label">Address</p>
-          <p className="mt-4 text-[16px] font-bold leading-snug">
+          <p className="text-[16px] font-bold leading-snug">
             {cafeInfo.addressFull}
           </p>
           <p className="mt-2 text-[14px] font-bold uppercase tracking-[0.05em] text-muted">
@@ -31,8 +29,7 @@ export function Footer() {
         </div>
 
         <nav className="col-span-4 border-t border-[color:rgb(28_28_28_/_0.2)] pt-5 md:col-span-2 lg:col-span-3">
-          <p className="label">Navigation</p>
-          <div className="mt-4 flex flex-col gap-2 text-[14px] font-bold uppercase tracking-[0.05em]">
+          <div className="flex flex-col gap-2 text-[14px] font-bold uppercase tracking-[0.05em]">
             {navItems.map((item) => (
               <a key={item.href} href={item.href} className="hover:text-primary">
                 {item.label}
@@ -42,8 +39,7 @@ export function Footer() {
         </nav>
 
         <div className="col-span-4 border-t border-[color:rgb(28_28_28_/_0.2)] pt-5 md:col-span-2 lg:col-span-3">
-          <p className="label">Social</p>
-          <div className="mt-4 flex flex-col gap-2 text-[14px] font-bold uppercase tracking-[0.05em]">
+          <div className="flex flex-col gap-2 text-[14px] font-bold uppercase tracking-[0.05em]">
             <a
               href="https://www.instagram.com/roh.bratislava/"
               target="_blank"

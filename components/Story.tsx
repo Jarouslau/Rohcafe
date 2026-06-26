@@ -3,16 +3,13 @@ export function Story() {
     <section id="onas" className="section-pad bg-bg">
       <div className="site-grid items-start">
         <div className="col-span-4 border-t-2 border-primary pt-6 md:col-span-4 lg:col-span-5">
-          <p className="label">Istropolis</p>
-          <h2 className="mt-5 text-[48px] font-bold uppercase leading-none tracking-[0.04em] text-text sm:text-[64px]">
-            PRÍBEH
+          <h2 className="text-[48px] font-bold uppercase leading-none tracking-[0.04em] text-text sm:text-[64px]">
+            Pri Istropolise
           </h2>
           <div className="mt-10 max-w-[520px] space-y-3 text-[18px] leading-relaxed tracking-[0.01em] text-text">
-            <p>ROH stojí pri mieste, kde Bratislava poznala Istropolis.</p>
-            <p>Z pôvodných materiálov ostal dotyk kameňa, betónu a pamäte.</p>
-            <p>Na rohu Vajnorskej je dnes menší rytmus: šálka, pohár, stôl.</p>
-            <p>Kaviareň cez deň, bar večer, miesto pre susedstvo.</p>
-            <p>Bez veľkých gest. Len dobrá káva, lokálne pivo a víno.</p>
+            <p>ROH je malá kaviareň na rohu pri Trnavskom mýte.</p>
+            <p>Dnu je bar, kávovar, vitrína s koláčmi a pár stolov pri oknách.</p>
+            <p>Vonku je ruch Vajnorskej a okolie Istropolisu. Nie koncept navyše, skôr normálne miesto na kávu, víno alebo pivo.</p>
           </div>
         </div>
 

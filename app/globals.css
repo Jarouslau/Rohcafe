@@ -78,15 +78,6 @@ a {
   padding-block: 64px;
 }
 
-.label {
-  color: var(--primary);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  line-height: 1;
-  text-transform: uppercase;
-}
-
 .rule-top {
   border-top: 2px solid var(--primary);
 }
@@ -289,58 +280,6 @@ a {
   transform: rotate(3deg);
 }
 
-.brand-object-strip {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  align-items: end;
-  gap: 8px;
-}
-
-.brand-object {
-  width: 100%;
-  height: clamp(92px, 26vw, 190px);
-  object-fit: contain;
-  object-position: center bottom;
-  filter: drop-shadow(0 8px 10px rgb(28 28 28 / 0.08));
-}
-
-.brand-object-pot {
-  transform: translateY(6%) rotate(-2deg) scale(1.18);
-}
-
-.brand-object-cup {
-  transform: translateY(-7%) rotate(2deg) scale(0.9);
-}
-
-.brand-object-spoon {
-  transform: translateY(8%) rotate(-17deg) scale(0.78);
-}
-
-.brand-object-takeaway {
-  transform: translateY(-2%) rotate(3deg) scale(0.95);
-}
-
-.cta-object {
-  display: none;
-  pointer-events: none;
-  position: absolute;
-  opacity: 0.92;
-}
-
-.cta-object-pot {
-  bottom: 16px;
-  left: 32px;
-  width: 320px;
-  transform: rotate(-4deg);
-}
-
-.cta-object-takeaway {
-  right: 64px;
-  top: 28px;
-  width: 190px;
-  transform: rotate(5deg);
-}
-
 @media (min-width: 768px) {
   .site-grid {
     grid-template-columns: repeat(8, minmax(0, 1fr));
@@ -412,29 +351,5 @@ a {
     top: 52%;
     width: 24%;
     height: 30%;
-  }
-
-  .brand-object-strip {
-    gap: 24px;
-  }
-
-  .brand-object {
-    height: clamp(150px, 18vw, 250px);
-  }
-
-  .cta-object {
-    display: block;
-  }
-}
-
-@media (min-width: 768px) and (max-width: 1023px) {
-  .cta-object-pot {
-    left: -48px;
-    width: 250px;
-  }
-
-  .cta-object-takeaway {
-    right: -32px;
-    width: 150px;
   }
 }

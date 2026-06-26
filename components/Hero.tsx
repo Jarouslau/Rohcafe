@@ -73,7 +73,7 @@ export function Hero() {
       aria-label="ROH Bratislava"
     >
       <img
-        src="/assets/rohbg.png"
+        src="/assets/roh-photo-interior.png"
         alt=""
         aria-hidden="true"
         className="hero-bg-image"
@@ -115,10 +115,10 @@ export function Hero() {
 
       <div className="absolute left-1/2 top-[66vh] z-10 w-[min(100%-32px,740px)] -translate-x-1/2 text-center sm:top-[68vh]">
         <p className="text-[20px] font-bold leading-tight tracking-[0.02em] text-bg sm:text-[28px]">
-          Kaviareň & bar na rohu {cafeInfo.addressShort}
+          Kaviareň s barom, vitrínou a kávou {cafeInfo.addressShort}
         </p>
         <p className="mt-3 text-[13px] font-bold uppercase tracking-[0.05em] text-primary sm:text-[14px]">
-          coffee · wine · beer
+          espresso · koláče · víno · pivo
         </p>
       </div>
     </section>

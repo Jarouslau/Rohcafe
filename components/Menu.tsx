@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { brandIllustrations, menuCategories, specials } from "@/data/site";
+import { menuCategories, specials } from "@/data/site";
 import { MenuRow } from "@/components/MenuRow";
 
 export function Menu() {
@@ -17,8 +17,10 @@ export function Menu() {
     <section id="ponuka" className="section-pad bg-bg">
       <div className="site-grid">
         <div className="col-span-4 border-t-2 border-primary pt-6 md:col-span-2 lg:col-span-3">
-          <p className="label">Ponuka</p>
-          <div className="mt-10 flex flex-row flex-wrap gap-2 md:flex-col md:gap-0">
+          <h2 className="text-[40px] font-bold uppercase leading-none tracking-[0.04em] text-text sm:text-[56px]">
+            Ponuka
+          </h2>
+          <div className="mt-8 flex flex-row flex-wrap gap-2 md:flex-col md:gap-0">
             {menuCategories.map((category) => {
               const isActive = category.key === activeCategory.key;
 
@@ -42,14 +44,10 @@ export function Menu() {
         </div>
 
         <div className="col-span-4 border-t-2 border-primary pt-6 md:col-span-4 lg:col-span-5">
-          <p className="label">{activeCategory.eyebrow}</p>
-          <div className="mt-5 flex items-end justify-between gap-6">
+          <div className="flex items-end justify-between gap-6">
             <h2 className="text-[48px] font-bold uppercase leading-none tracking-[0.04em] text-text sm:text-[64px]">
               {activeCategory.label}
             </h2>
-            <span className="hidden text-[12px] font-bold uppercase tracking-[0.05em] text-primary sm:block">
-              €
-            </span>
           </div>
           {activeCategory.note ? (
             <p className="mt-4 max-w-[420px] text-[16px] leading-snug text-muted">
@@ -67,7 +65,9 @@ export function Menu() {
         </div>
 
         <aside className="col-span-4 border-t-2 border-primary pt-6 md:col-span-2 lg:col-span-4">
-          <p className="label">Sezónne / špeciály</p>
+          <h3 className="text-[26px] font-bold uppercase leading-none tracking-[0.04em] text-text">
+            Na bare teraz
+          </h3>
           <div className="mt-6 aspect-[4/3] overflow-hidden">
             <img
               src="/assets/roh-photo-espresso.png"
@@ -81,20 +81,6 @@ export function Menu() {
             ))}
           </ul>
         </aside>
-
-        <div className="col-span-4 mt-10 border-t-2 border-primary pt-8 md:col-span-8 lg:col-span-12">
-          <div className="brand-object-strip" aria-label="ROH ilustrácie kávy">
-            {brandIllustrations.map((item) => (
-              <img
-                key={item.src}
-                src={item.src}
-                alt={item.alt}
-                className={item.className}
-                loading="lazy"
-              />
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );
